@@ -1,0 +1,47 @@
+body {
+  background-color: #fdf6e3;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.App {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+h1 {
+  color: darkgreen;
+}
+
+.counter {
+  border: 2px solid darkgreen;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.counter p {
+  font-size: 30px;
+  margin: 0 0 10px 0;
+}
+
+.counter button {
+  background-color: darkgreen;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+}
+
+.filter-list input {
+  padding: 5px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.filter-list ul {
+  padding-left: 20px;
+}
+
+.filter-list li {
+  padding: 3px 0;
+}
